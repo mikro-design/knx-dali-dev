@@ -1,0 +1,10 @@
+bus = "DALI"
+maker = "IR-TEC"
+order_number = "MRA-514"
+name = "Occupancy and light sensor"
+mounted = "ceiling"
+gear = "sensor"
+gtin = ["4711498310019"]
+dali_version = 2
+parts = [101, 103, 303, 304]
+sources = ["https://www.dali-alliance.org/products/7139/"]

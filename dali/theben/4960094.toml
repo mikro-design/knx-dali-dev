@@ -1,0 +1,10 @@
+bus = "DALI"
+maker = "Theben"
+order_number = "4960094"
+name = "TA 4 S DALI-2 push button interface, 4 inputs"
+mounted = "inside"
+gear = "buttons"
+gtin = ["4003468491584"]
+dali_version = 2
+parts = [101, 103, 301, 302]
+sources = ["https://www.dali-alliance.org/products/3816/"]

@@ -1,0 +1,13 @@
+bus = "KNX"
+maker = "MDT"
+order_number = "JAL-0410.02"
+name = "Blind actuator, 4 outputs, 230 V"
+maker_id = 131
+mounted = "board"
+modules = 4
+product_file = "https://www.mdt.de/downloads/produktdatenbanken-enthaelt-die-datenbanken-und-die-dcs-apps.html"
+sources = ["https://www.mdt.fr/fileadmin/user_upload/user_upload/download/MDT_AOI_Shutter_Actuator_02.pdf"]
+
+[[channels]]
+names = "A-D"
+does = "blind"

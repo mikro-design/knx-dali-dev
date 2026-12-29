@@ -1,0 +1,12 @@
+bus = "KNX"
+maker = "MDT"
+order_number = "SCN-P360D3.02"
+name = "Presence detector, 360°, 4 light channels"
+maker_id = 131
+mounted = "ceiling"
+product_file = "https://www.mdt.de/downloads/produktdatenbanken-enthaelt-die-datenbanken-und-die-dcs-apps.html"
+sources = ["https://www.mdt.de/fileadmin/user_upload/user_upload/download/Archiv/MDT_DS_Presence_Detector_02.pdf"]
+
+[[channels]]
+names = "Light channel 1-4"
+does = "presence"

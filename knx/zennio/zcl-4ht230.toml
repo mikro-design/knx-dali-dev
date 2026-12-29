@@ -1,0 +1,12 @@
+bus = "KNX"
+maker = "Zennio"
+order_number = "ZCL-4HT230"
+name = "HeatingBOX 230V 4X heating actuator, 4 valves"
+mounted = "board"
+modules = 2
+bus_current = 10
+sources = ["https://assets.zennio.com/datasheet/Datasheet_HeatingBOX_230V_4X_RU_Ed3.pdf"]
+
+[[channels]]
+names = "Output 1-4"
+does = "heating"

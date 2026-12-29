@@ -1,0 +1,10 @@
+bus = "DALI"
+maker = "Emtrons"
+order_number = "10202030313000"
+name = "EM202 emergency exit sign with its own battery"
+mounted = "inside"
+gear = "emergency"
+gtin = ["6975632650104"]
+dali_version = 2
+parts = [101, 102, 202]
+sources = ["https://www.dali-alliance.org/products/9354/"]

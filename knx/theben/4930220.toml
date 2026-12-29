@@ -1,0 +1,12 @@
+bus = "KNX"
+maker = "Theben"
+order_number = "4930220"
+name = "RMG 8 S KNX switching actuator, 8 outputs, 16 A"
+mounted = "board"
+modules = 4
+bus_current = 4
+sources = ["https://www.theben.de/product/4930220/datasheet"]
+
+[[channels]]
+names = "Channel 1-8"
+does = "switch"

@@ -1,0 +1,10 @@
+bus = "DALI"
+maker = "JISIM"
+order_number = "JD3215"
+name = "LED driver, constant current, tunable white"
+mounted = "inside"
+gear = "driver"
+gtin = ["6977959920014"]
+dali_version = 2
+parts = [101, 102, 209]
+sources = ["https://www.dali-alliance.org/products/9669/"]

@@ -1,0 +1,12 @@
+bus = "KNX"
+maker = "Zennio"
+order_number = "ZIO-MB16P"
+name = "MAXinBOX 16 Plus actuator, 16 outputs, 16 A"
+mounted = "board"
+modules = 8
+bus_current = 10
+sources = ["https://assets.zennio.com/datasheet/Datasheet_MAXinBOX16_Plus_EN_Ed5.pdf"]
+
+[[channels]]
+names = "Output 1-16"
+does = "switch"

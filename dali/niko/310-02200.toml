@@ -1,0 +1,10 @@
+bus = "DALI"
+maker = "Niko"
+order_number = "310-02200"
+name = "DALI-2 push button interface, 4 inputs"
+mounted = "inside"
+gear = "buttons"
+gtin = ["5413736388147"]
+dali_version = 2
+parts = [101, 103, 301]
+sources = ["https://www.dali-alliance.org/products/5461/"]

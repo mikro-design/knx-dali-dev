@@ -1,0 +1,13 @@
+bus = "KNX"
+maker = "MDT"
+order_number = "AKH-0800.03"
+name = "Heating actuator, 8 outputs, 24 to 230 V AC"
+maker_id = 131
+mounted = "board"
+modules = 4
+product_file = "https://www.mdt.de/downloads/produktdatenbanken-enthaelt-die-datenbanken-und-die-dcs-apps.html"
+sources = ["https://www.mdt.fr/fileadmin/user_upload/user_upload/download/MDT_AOI_Heating_Actuator_03.pdf"]
+
+[[channels]]
+names = "A-H"
+does = "heating"

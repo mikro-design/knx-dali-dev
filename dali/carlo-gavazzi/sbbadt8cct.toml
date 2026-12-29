@@ -1,0 +1,11 @@
+bus = "DALI"
+maker = "Carlo Gavazzi"
+order_number = "SBBADT8CCT"
+name = "LED driver, constant current, 50 W, tunable white"
+mounted = "inside"
+gear = "driver"
+gtin = ["8030956087055"]
+dali_version = 2
+parts = [101, 102, 207, 209]
+watts = 50
+sources = ["https://www.dali-alliance.org/products/4954/"]

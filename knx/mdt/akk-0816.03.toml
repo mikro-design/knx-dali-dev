@@ -1,0 +1,13 @@
+bus = "KNX"
+maker = "MDT"
+order_number = "AKK-0816.03"
+name = "Switching actuator, 8 outputs, 16 A"
+maker_id = 131
+mounted = "board"
+modules = 4
+product_file = "https://www.mdt.de/downloads/produktdatenbanken-enthaelt-die-datenbanken-und-die-dcs-apps.html"
+sources = ["https://www.mdt.de/fileadmin/user_upload/user_upload/download/MDT_DS_Switch_Actuator_AKK_REG_03.pdf"]
+
+[[channels]]
+names = "A-H"
+does = "switch"

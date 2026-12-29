@@ -1,0 +1,11 @@
+bus = "DALI"
+maker = "Tridonic"
+order_number = "28001909"
+name = "LCA 50W 350-1050mA DT8 lp PRE, tunable white"
+mounted = "inside"
+gear = "driver"
+gtin = ["9006210623023"]
+dali_version = 2
+parts = [101, 102, 207, 209, 251, 252, 253]
+watts = 50
+sources = ["https://www.dali-alliance.org/products/3356/"]

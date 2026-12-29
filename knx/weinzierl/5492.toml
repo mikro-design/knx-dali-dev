@@ -1,0 +1,16 @@
+bus = "KNX"
+maker = "Weinzierl"
+order_number = "5492"
+name = "KNX TP Push Button 420.1 secure, with room thermostat"
+mounted = "wall"
+bus_current = 12
+product_file = "https://weinzierl.de/en/download/"
+sources = ["https://weinzierl.de/en/products/knx-tp-push-button-420-1-secure/"]
+
+[[channels]]
+names = "Button 1-4"
+does = "key"
+
+[[channels]]
+names = "Thermostat"
+does = "thermostat"

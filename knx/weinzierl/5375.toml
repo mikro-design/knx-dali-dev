@@ -1,0 +1,13 @@
+bus = "KNX"
+maker = "Weinzierl"
+order_number = "5375"
+name = "KNX TP Push Button 420 secure, single rocker"
+mounted = "wall"
+bus_current = 3
+secure = true
+product_file = "https://weinzierl.de/en/download/"
+sources = ["https://weinzierl.de/images/products/420/downloads/weinzierl-420-knx-tp-push-button-5375-5325-datasheet-en.pdf"]
+
+[[channels]]
+names = "Button 1-4"
+does = "key"

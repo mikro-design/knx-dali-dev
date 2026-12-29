@@ -1,0 +1,4 @@
+- [ ] Everything in it is on a page under `sources`.
+- [ ] There are no product files (`.knxprod`), texts or pictures of the maker in it.
+- [ ] `python3 check.py` finds nothing wrong.
+- [ ] I give it to everybody for every purpose (CC0).

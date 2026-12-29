@@ -1,0 +1,14 @@
+bus = "KNX"
+maker = "Weinzierl"
+order_number = "5491"
+name = "KNX IO 512 secure switching actuator, 12 outputs, 16 A"
+mounted = "board"
+modules = 6
+bus_current = 5
+secure = true
+product_file = "https://weinzierl.de/en/download/"
+sources = ["https://weinzierl.de/images/products/512/downloads/weinzierl-512-knx-io-secure-5491-datasheet-en.pdf"]
+
+[[channels]]
+names = "Output 1-12"
+does = "switch"

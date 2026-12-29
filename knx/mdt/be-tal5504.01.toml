@@ -1,0 +1,12 @@
+bus = "KNX"
+maker = "MDT"
+order_number = "BE-TAL5504.01"
+name = "Push button Lite 55, 4 keys"
+maker_id = 131
+mounted = "wall"
+product_file = "https://www.mdt.de/downloads/produktdatenbanken-enthaelt-die-datenbanken-und-die-dcs-apps.html"
+sources = ["https://siblik.com/fileadmin/mam/medias/docus/176/MDTBETAL55016B1_Beschreibung.pdf"]
+
+[[channels]]
+names = "Push button 1-4"
+does = "key"

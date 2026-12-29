@@ -1,0 +1,11 @@
+bus = "DALI"
+maker = "AcTEC"
+order_number = "90130601"
+name = "LT-75-48D TW LED driver 48 V, 75 W, tunable white"
+mounted = "inside"
+gear = "driver"
+gtin = ["6974487500589"]
+dali_version = 2
+parts = [101, 102, 207, 209]
+watts = 75
+sources = ["https://www.dali-alliance.org/products/8271/"]

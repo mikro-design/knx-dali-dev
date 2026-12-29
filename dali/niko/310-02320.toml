@@ -1,0 +1,10 @@
+bus = "DALI"
+maker = "Niko"
+order_number = "310-02320"
+name = "DALI-2 relay module, 8 A"
+mounted = "board"
+gear = "relay"
+gtin = ["5413736388161"]
+dali_version = 2
+parts = [101, 102, 208]
+sources = ["https://www.dali-alliance.org/products/5946/"]
