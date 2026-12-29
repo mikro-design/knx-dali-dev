@@ -1,0 +1,14 @@
+bus = "DALI"
+maker = "Mean Well"
+order_number = "LCM-40DA2"
+name = "LED driver, 42 W, 350-1050 mA set by DIP switch"
+mounted = "inside"
+gear = "driver"
+gtin = ["6971663550154"]
+dali_version = 2
+parts = [101, 102, 207, 251]
+watts = 42
+sources = [
+    "https://www.meanwell.com/Upload/PDF/LCM-40DA2/LCM-40DA2-SPEC.PDF",
+    "https://www.dali-alliance.org/products/3226/",
+]

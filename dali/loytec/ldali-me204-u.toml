@@ -1,0 +1,12 @@
+bus = "DALI"
+maker = "LOYTEC"
+order_number = "LDALI-ME204-U"
+name = "BACnet/DALI controller, 4 lines with bus supplies"
+mounted = "board"
+gear = "controller"
+lines = 4
+supplies = 116 # to each line
+gtin = ["4710901730581", "4718018520521"]
+dali_version = 2
+parts = [101, 103]
+sources = ["https://www.loytec.com/component/docman/doc_download/91-l-dali-bacnet-controller-ldali-me201-u,-ldali-me204-u-datasheet", "https://www.dali-alliance.org/products/2866/", "https://www.dali-alliance.org/products/9092/"]

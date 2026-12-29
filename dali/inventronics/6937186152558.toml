@@ -1,0 +1,14 @@
+bus = "DALI"
+maker = "Inventronics"
+order_number = "6937186152558"
+name = "OTi DALI 80/220-240/2A1 LT2 L LED driver, linear"
+mounted = "inside"
+gear = "driver"
+gtin = ["6937186152558"]
+dali_version = 2
+parts = [101, 102, 207]
+watts = 80
+sources = [
+    "https://products.inventronicsglobal.com/6937186152558/product",
+    "https://www.dali-alliance.org/products/11267/",
+]

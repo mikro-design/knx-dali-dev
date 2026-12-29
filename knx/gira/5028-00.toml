@@ -1,0 +1,47 @@
+bus = "KNX"
+maker = "Gira"
+order_number = "5028 00"
+name = "Switching actuator, 16 outputs, or blind actuator, 8 outputs, 16 A, Standard"
+maker_id = 8
+mounted = "board"
+modules = 8
+bus_current = 18 # at most, from 5 mA
+secure = true
+gtin = ["4010337061076"]
+sources = [
+  "https://api.katalog.gira.de/api/datasheet/getPDF/de_CH/502800",
+  "https://partner.gira.de/data3/50233410.pdf", # objects, documentation of 10.01.2023
+  "https://raw.githubusercontent.com/calimero-project/calimero-tools/master/resources/knxManufacturers.properties",
+]
+not_simulated = [
+  "Blind actuator: two neighbouring outputs each can drive one blind instead, up to 8 blinds, also mixed",
+  "Delays and staircase light",
+  "Scenes",
+  "Lock and forced position",
+  "Logic operation of each output",
+  "Combined status objects",
+  "Safety functions, sun protection and twilight function for blinds",
+  "What it does when bus power returns",
+  "Manual operation and LEDs",
+  "Its message that it is in operation",
+  "Use in a Gira One system",
+]
+
+# As a switching actuator, which is the first use the maker names.
+
+[[channels]]
+names = "A 1-16" # printed as A1 to A16
+does = "switch"
+apart = 22 # the objects of the second output start at 620
+
+[[channels.objects]]
+number = 598
+name = "Switch"
+type = "1.001"
+flags = "CWU"
+
+[[channels.objects]]
+number = 599
+name = "Status on/off"
+type = "1.001"
+flags = "CRTU"

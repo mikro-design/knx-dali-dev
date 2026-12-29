@@ -1,0 +1,13 @@
+bus = "KNX"
+maker = "ABB"
+order_number = "SV/S30.640.3.1"
+name = "Bus power supply, 640 mA"
+system = "supply"
+supplies = 640
+maker_id = 2
+mounted = "board"
+modules = 4
+sources = [
+  "https://nizke-napeti.cz.abb.com/zdroj-napajeci-knx-radovy-18088/zdroj-napajeci-selv-640-ma-radovy-2cdg110167r0011?mime=pdf",
+  "https://raw.githubusercontent.com/calimero-project/calimero-tools/master/resources/knxManufacturers.properties",
+]

@@ -1,0 +1,15 @@
+bus = "DALI"
+maker = "Lunatone"
+order_number = "86456203-HS-WE"
+name = "DALI-2 RM16 HS WE relay, 1 changeover contact, 8 A continuous"
+mounted = "board"
+modules = 1
+gear = "relay"
+dali_version = 2
+parts = [101, 102, 208]
+addresses = 1
+sources = [
+    "https://www.lunatone.com/wp-content/uploads/2026/03/86456944_86456203_DALI-2_RM8_RM16_RM25_EN_D0130.pdf",
+    "https://www.lunatone.com/wp-content/uploads/2026/05/86456203-HS-WE_DALI-2_RM16_HS_WE_AT0130f.pdf",
+    "https://www.dali-alliance.org/products/6502/",
+]

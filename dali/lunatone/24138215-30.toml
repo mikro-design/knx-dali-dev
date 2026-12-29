@@ -1,0 +1,11 @@
+bus = "DALI"
+maker = "Lunatone"
+order_number = "24138215-30"
+name = "DALI-2 USB interface with a 30 mA bus supply"
+mounted = "inside"
+gear = "interface"
+supplies = 30
+gtin = ["9010342014000"]
+dali_version = 2
+parts = [101, 103]
+sources = ["https://www.lunatone.com/wp-content/uploads/2023/01/24138215_DALI-2_USB30mA_GER_D0114.pdf", "https://www.dali-alliance.org/products/6609/"]

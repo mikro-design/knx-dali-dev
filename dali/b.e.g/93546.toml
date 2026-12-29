@@ -1,0 +1,10 @@
+bus = "DALI"
+maker = "B.E.G."
+order_number = "93546"
+name = "PD4N-BMS DALI-2, presence and light sensor"
+mounted = "ceiling"
+gear = "sensor"
+gtin = ["4007529935468"]
+dali_version = 2
+parts = [101, 103, 301, 303, 304]
+sources = ["https://www.beg-luxomat.com/en/products/details/PD4N-BMS-DALI-2-93546/", "https://www.dali-alliance.org/products/3503/"]

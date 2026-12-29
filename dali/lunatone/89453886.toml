@@ -1,0 +1,12 @@
+bus = "DALI"
+maker = "Lunatone"
+order_number = "89453886"
+name = "DALI-2 IoT Gateway, Ethernet to DALI"
+mounted = "board"
+modules = 1.5
+gear = "gateway"
+lines = 1
+gtin = ["9010342013607"]
+dali_version = 2
+parts = [101, 103]
+sources = ["https://www.lunatone.com/wp-content/uploads/2021/08/89453886_DALI2_IOT_EN_D0099.pdf", "https://www.dali-alliance.org/products/3912/"]

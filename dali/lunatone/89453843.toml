@@ -1,0 +1,14 @@
+bus = "DALI"
+maker = "Lunatone"
+order_number = "89453843"
+name = "LED dimmer for 12-48 V strips, RGBW, 16 A"
+mounted = "inside"
+gear = "driver"
+dali_version = 2
+parts = [101, 102, 207, 209]
+addresses = 1
+sources = [
+    "https://www.lunatone.com/en/product/dali-rgbw-led-dimmer-cv-dt8/",
+    "https://www.lunatone.com/wp-content/uploads/2018/03/86458509_DALI_RGBW_LED_Dimmer_CV_SD2_EN_D0040.pdf",
+    "https://www.dali-alliance.org/products/11308/",
+]

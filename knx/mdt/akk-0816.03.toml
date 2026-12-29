@@ -6,8 +6,266 @@ maker_id = 131
 mounted = "board"
 modules = 4
 product_file = "https://www.mdt.de/downloads/produktdatenbanken-enthaelt-die-datenbanken-und-die-dcs-apps.html"
-sources = ["https://www.mdt.de/fileadmin/user_upload/user_upload/download/MDT_DS_Switch_Actuator_AKK_REG_03.pdf"]
+sources = [
+  "https://www.mdt.de/fileadmin/user_upload/user_upload/download/MDT_DS_Switch_Actuator_AKK_REG_03.pdf",
+  "https://www.mdt.de/fileadmin/user_upload/user_upload/download/MDT_THB_AKK_03_Schaltaktor.pdf", # settings and behaviour, version 1.5 of 11/2021
+  "https://www.mdt.de/download/MDT_TM_Switch_Actuator_03.pdf", # types of the objects, version 1.2 of 07/2017
+]
+not_simulated = [
+  "Logic functions",
+  "Scenes",
+  "What it does when bus power fails and returns",
+  "Manual operation and LEDs",
+  "Its message that it is in operation",
+]
+
+[[objects]]
+number = 96 # after those of the eight channels
+is = "central"
+name = "Central function"
+type = "1.001"
+flags = "CW"
 
 [[channels]]
 names = "A-H"
 does = "switch"
+apart = 12 # the objects of channel B start at 12
+
+# What the channel is used for
+
+[[channels.settings]]
+means = "function"
+name = "Function of the channel"
+choices = { off = "Not active", switch = "Switching", staircase = "Staircase light", pulse = "Switch pulse" }
+default = "switch"
+
+[[channels.settings]]
+means = "contact"
+name = "Relay mode"
+choices = { open = "Normally open", closed = "Normally closed" }
+default = "open"
+when = { function = ["switch", "staircase", "pulse"] }
+
+# Switching
+
+[[channels.settings]]
+means = "on_delay"
+name = "On delay"
+unit = "s"
+range = [0, 30000]
+default = 0
+when = { function = ["switch"] }
+
+[[channels.settings]]
+means = "off_delay"
+name = "Off delay"
+unit = "s"
+range = [0, 30000]
+default = 0
+when = { function = ["switch"] }
+
+# Staircase light
+
+[[channels.settings]]
+means = "staircase_time"
+name = "Staircase time"
+unit = "s"
+range = [1, 30000]
+default = 120
+when = { function = ["staircase"] }
+
+[[channels.settings]]
+means = "extend"
+name = "Pressed again while it is on"
+choices = { no = "Time goes on", restart = "Time starts again", add = "Time is added" }
+default = "restart"
+when = { function = ["staircase"] }
+
+[[channels.settings]]
+means = "manual_off"
+name = "Can be switched off before its time"
+choices = { no = "No", yes = "Yes" }
+default = "yes"
+when = { function = ["staircase"] }
+
+[[channels.settings]]
+means = "prewarning"
+name = "Warning before it goes off"
+choices = { no = "None", light = "Light goes out for a moment", object = "Warning object", both = "Light and warning object" }
+default = "no"
+when = { function = ["staircase"] }
+
+[[channels.settings]]
+means = "prewarning_off"
+name = "Light is out as a warning for"
+unit = "s"
+range = [0, 30000]
+default = 1
+when = { function = ["staircase"], prewarning = ["light", "both"] }
+
+[[channels.settings]]
+means = "prewarning_time"
+name = "Time after the warning"
+unit = "s"
+range = [0, 30000]
+default = 10
+when = { function = ["staircase"], prewarning = ["light", "object", "both"] }
+
+[[channels.settings]]
+means = "extra_switch"
+name = "Additional object that switches without the time"
+choices = { no = "No", yes = "Yes" }
+default = "no"
+when = { function = ["staircase"] }
+
+# Pulse
+
+[[channels.settings]]
+means = "pulse_time"
+name = "Pulse time"
+unit = "ms"
+range = [300, 30000]
+default = 500
+when = { function = ["pulse"] }
+
+[[channels.settings]]
+means = "pulse_again"
+name = "Second pulse"
+choices = { no = "No", yes = "Yes" }
+default = "no"
+when = { function = ["pulse"] }
+
+[[channels.settings]]
+means = "pulse_pause"
+name = "Time to the second pulse"
+unit = "ms"
+range = [500, 30000]
+default = 500
+when = { function = ["pulse"], pulse_again = ["yes"] }
+
+# For switching and staircase light
+
+[[channels.settings]]
+means = "central"
+name = "Follows the central object"
+choices = { no = "No", yes = "Yes" }
+default = "no"
+when = { function = ["switch", "staircase"] }
+
+[[channels.settings]]
+means = "report"
+name = "Sends its state"
+choices = { never = "Never, only when asked", change = "When it changes", change_and_lock = "When it changes, also by locking", always = "After every command" }
+default = "change"
+when = { function = ["switch", "staircase"] }
+
+[[channels.settings]]
+means = "report_every"
+name = "Sends its state again every (0 = not)"
+unit = "s"
+range = [0, 30000]
+default = 0
+when = { function = ["switch", "staircase"] }
+
+[[channels.settings]]
+means = "inverted"
+name = "Additional inverted state"
+choices = { no = "No", yes = "Yes" }
+default = "no"
+when = { function = ["switch", "staircase"] }
+
+# Locking
+
+[[channels.settings]]
+means = "at_lock"
+name = "When it is locked"
+choices = { off = "Off", on = "On", keep = "No change" }
+default = "keep"
+when = { function = ["switch", "staircase"] }
+
+[[channels.settings]]
+means = "at_lock"
+name = "When it is locked"
+choices = { off = "Off", keep = "No change" }
+default = "keep"
+when = { function = ["pulse"] }
+
+[[channels.settings]]
+means = "at_unlock"
+name = "When it is unlocked"
+choices = { off = "Off", on = "On", keep = "No change", catch_up = "As before, or what was asked for since", previous = "As before" }
+default = "keep"
+when = { function = ["switch"] }
+
+[[channels.settings]]
+means = "at_unlock"
+name = "When it is unlocked"
+choices = { off = "Off", start = "Starts its time or pulse" }
+default = "off"
+when = { function = ["staircase", "pulse"] }
+
+# Group objects, with the numbers of channel A
+
+[[channels.objects]]
+number = 0
+is = "switch"
+name = "Switch"
+type = "1.001"
+flags = "CW"
+when = { function = ["switch"] }
+
+[[channels.objects]]
+number = 0
+is = "switch"
+name = "Switch without the time"
+type = "1.001"
+flags = "CW"
+when = { function = ["staircase"], extra_switch = ["yes"] }
+
+[[channels.objects]]
+number = 1
+is = "staircase"
+name = "Staircase light"
+type = "1.001"
+flags = "CW"
+when = { function = ["staircase"] }
+
+[[channels.objects]]
+number = 1
+is = "pulse"
+name = "Switch pulse"
+type = "1.001"
+flags = "CW"
+when = { function = ["pulse"] }
+
+[[channels.objects]]
+number = 3
+is = "prewarning"
+name = "Prewarning"
+type = "1.001"
+flags = "CRT"
+when = { function = ["staircase"], prewarning = ["object", "both"] }
+
+[[channels.objects]]
+number = 4
+is = "lock"
+name = "Lock"
+type = "1.003"
+flags = "CW"
+when = { function = ["switch", "staircase", "pulse"] }
+
+[[channels.objects]]
+number = 7
+is = "state"
+name = "State"
+type = "1.011"
+flags = "CRT"
+when = { function = ["switch", "staircase"] }
+
+[[channels.objects]]
+number = 8
+is = "inverted_state"
+name = "Inverted state"
+type = "1.011"
+flags = "CRT"
+when = { function = ["switch", "staircase"], inverted = ["yes"] }

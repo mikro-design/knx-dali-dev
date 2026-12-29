@@ -1,0 +1,18 @@
+bus = "KNX"
+maker = "ABB"
+order_number = "SA/S12.16.2.1" # order code 2CDG 110 162 R0011
+name = "Switching actuator, 12 outputs, 16 A"
+maker_id = 2
+mounted = "board"
+modules = 12
+bus_current = 12 # less than this
+sources = [
+  "https://knx.org/devices/sas121621-switch-actuator12-fold16amdrc",
+  "https://www.knx.org/devices/2/M-0002_H-2CDG.20110.20162.20R0011-1_HP-A083-32-6FE9_CI-2CDG.20110.20162.20R0011-1/en-US/download", # technical data 2CDC505051D0205 of ABB
+  "https://raw.githubusercontent.com/calimero-project/calimero-tools/master/resources/knxManufacturers.properties",
+]
+not_simulated = ["Manual operation"]
+
+[[channels]]
+names = "A-L"
+does = "switch"

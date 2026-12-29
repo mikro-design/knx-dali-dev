@@ -1,0 +1,68 @@
+bus = "KNX"
+maker = "MDT"
+order_number = "JAL-0810.02"
+name = "Blind actuator, 8 outputs, 230 V"
+maker_id = 131
+mounted = "board"
+modules = 8
+product_file = "https://www.mdt.de/downloads/produktdatenbanken-enthaelt-die-datenbanken-und-die-dcs-apps.html"
+sources = [
+  "https://www.mdt.de/fileadmin/user_upload/user_upload/download/MDT_DB_Jalousieaktor_02.pdf",
+  "https://www.mdt.de/fileadmin/user_upload/user_upload/download/MDT_THB_Jalousieaktor_02.pdf", # objects, version 1.4 of 06/2022
+  "https://raw.githubusercontent.com/calimero-project/calimero-tools/master/resources/knxManufacturers.properties",
+]
+not_simulated = [
+  "Central and automatic positions, with their objects",
+  "Scenes",
+  "Shading by the position of the sun",
+  "Ventilation with window contacts",
+  "Wind, rain, frost and fire alarm",
+  "Lock, priority and forced operation",
+  "States of direction, movement, end positions and locks",
+  "Roller shutter mode",
+  "What it does when bus power fails and returns",
+  "Manual operation and LEDs",
+]
+
+# In blind mode. The positions and their states are there when they are switched on in ETS.
+
+[[channels]]
+names = "A-H"
+does = "blind"
+apart = 29 # the objects of channel B start at 52
+
+[[channels.objects]]
+number = 23
+name = "Up/down"
+type = "1.008"
+flags = "CW"
+
+[[channels.objects]]
+number = 24
+name = "Stop/step"
+type = "1.007"
+flags = "CW"
+
+[[channels.objects]]
+number = 30
+name = "Position"
+type = "5.001"
+flags = "CW"
+
+[[channels.objects]]
+number = 31
+name = "Slat position"
+type = "5.001"
+flags = "CW"
+
+[[channels.objects]]
+number = 32
+name = "Status position"
+type = "5.001"
+flags = "CRT"
+
+[[channels.objects]]
+number = 33
+name = "Status slat position"
+type = "5.001"
+flags = "CRT"

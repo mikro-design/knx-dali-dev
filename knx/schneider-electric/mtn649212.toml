@@ -1,0 +1,26 @@
+bus = "KNX"
+maker = "Schneider Electric"
+order_number = "MTN649212"
+name = "Switching actuator, 12 outputs, 10 A, with manual operation"
+mounted = "board"
+modules = 6
+gtin = ["3606485011837"]
+sources = [
+  "https://www.se.com/uk/en/product/MTN649212/switch-actuator-regk-12x230-10-with-manual-mode-light-grey/",
+  "https://www.se.com/vn/en/product/download-pdf/MTN649212?filename=Schneider+Electric_KNX-system_MTN649212.pdf",
+  "https://download.se.com/files?p_enDocType=User+guide&p_Doc_Ref=6492xx_SW_EN", # application 4820/1.1
+]
+not_simulated = [
+  "Delays and staircase light with warning",
+  "Central function",
+  "Scenes",
+  "Logic operation or priority control",
+  "Disable function",
+  "What it does when bus or mains power fails and returns",
+  "State of the mains voltage",
+  "Manual operation and LEDs",
+]
+
+[[channels]]
+names = "Channel 1-12"
+does = "switch"

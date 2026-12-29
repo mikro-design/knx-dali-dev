@@ -1,0 +1,16 @@
+bus = "KNX"
+maker = "MDT"
+order_number = "SCN-IP000.03"
+name = "IP interface, 4 tunnels"
+system = "interface"
+tunnels = 4
+maker_id = 131
+mounted = "board"
+modules = 2
+secure = true
+product_file = "https://www.mdt-group.com/products/product-detail/system-devices/system-devices/ip-interface.html"
+sources = [
+  "https://www.mdt-group.com/products/product-detail/system-devices/system-devices/ip-interface.html",
+  "https://www.mdt.de/fileadmin/user_upload/user_upload/download/MDT_DS_IP_Interface_Router_03.pdf",
+  "https://raw.githubusercontent.com/calimero-project/calimero-tools/master/resources/knxManufacturers.properties",
+]

@@ -1,0 +1,14 @@
+bus = "DALI"
+maker = "eldoLED"
+order_number = "DL20CA-E2Z0C"
+name = "DUALdrive LED driver, 20 W, tunable white, compact"
+mounted = "inside"
+gear = "driver"
+gtin = ["8720053680968"]
+dali_version = 2
+parts = [101, 102, 207, 209]
+watts = 20
+sources = [
+    "https://www.eldoled.com/-/media/abl/eldoled/files/resources/eldoled-compact-stand-alone-family.pdf?forceBehavior=open",
+    "https://www.dali-alliance.org/products/6234/",
+]

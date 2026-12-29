@@ -1,0 +1,30 @@
+bus = "KNX"
+maker = "MDT"
+order_number = "AKS-2016.04S"
+name = "Switching actuator, 20 outputs, 16 A, Secure"
+maker_id = 131
+mounted = "board"
+modules = 12
+secure = true
+product_file = "https://www.mdt.de/downloads/produktdatenbanken-enthaelt-die-datenbanken-und-die-dcs-apps.html"
+sources = [
+  "https://www.mdt.de/fileadmin/user_upload/user_upload/download/AKS-xx16-04S_MDT_AOI_DE_EN.pdf",
+  "https://www.mdt.de/produkte/produktdetail/aktorik/schaltaktoren/schaltaktor-aks-standard-16-a-secure.html",
+  "https://www.mdt.de/download/MDT_Produktliste_CH.pdf",
+  "https://raw.githubusercontent.com/calimero-project/calimero-tools/master/resources/knxManufacturers.properties",
+]
+not_simulated = [
+  "Up to six central objects with their states",
+  "Delays and staircase light",
+  "Logic functions",
+  "Scenes",
+  "Threshold switch",
+  "Counter of operating hours",
+  "Priority and forced operation, with a time after which they end",
+  "Inverted and repeated state",
+  "Manual operation and LEDs",
+]
+
+[[channels]]
+names = "A-T"
+does = "switch"

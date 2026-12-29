@@ -1,0 +1,10 @@
+bus = "DALI"
+maker = "Tridonic"
+order_number = "28002384"
+name = "MSensor G3 SFI 30 PIR 5DPI WH, presence and light, for luminaires"
+mounted = "inside"
+gear = "sensor"
+gtin = ["9006210672502"]
+dali_version = 2
+parts = [101, 103, 301, 303, 304, 351]
+sources = ["https://resources.tridonic.com/PDB/Ressource/GroupPdf/en/MSensor_G3_PIR_5DPI_28692.pdf", "https://www.dali-alliance.org/products/2607/"]

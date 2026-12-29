@@ -1,0 +1,15 @@
+bus = "DALI"
+maker = "Philips"
+order_number = "929002861206"
+name = "Xitanium 36W 0.3-1.05A 54V SR LED driver with bus supply"
+mounted = "inside"
+gear = "driver"
+supplies = 52 # powers the DALI bus itself, unless that is switched off
+gtin = ["8719514326927"]
+dali_version = 2
+parts = [101, 102, 207, 250, 251, 252, 253]
+watts = 37
+sources = [
+    "https://www.assets.signify.com/is/content/Signify/929002861206-Xitanium-Xitanium-36W-WH-03-105A-54V-SR-Is-230V-20260609-PDS",
+    "https://www.dali-alliance.org/products/4219/",
+]

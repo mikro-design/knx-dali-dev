@@ -1,0 +1,133 @@
+bus = "KNX"
+maker = "ABB"
+order_number = "SA/S12.16.2.2" # order code 2CDG110264R0011
+name = "Switching actuator, 12 outputs, 16 A"
+maker_id = 2
+mounted = "board"
+modules = 12
+bus_current = 12 # less than this
+sources = [
+  "https://library.e.abb.com/public/4bbd635de75a4963b4683140b34ec383/SAS_xx22_PH_EN_V1-3_2CDC505172D0211_Rev_C.pdf", # settings, behaviour and objects
+  "https://knx.org/devices/sas121622-switch-act-12-f-16a-mdrc-1",
+  "https://raw.githubusercontent.com/calimero-project/calimero-tools/master/resources/knxManufacturers.properties",
+]
+not_simulated = [
+  "Normally closed contact: its state object tells the position of the contact",
+  "Delays: being told the same again starts them again",
+  "Flashing",
+  "Staircase time that adds up to a most of 2 to 5 times",
+  "Staircase light that also starts with 0",
+  "Warning by going out for a moment, one to five times",
+  "Permanent on, block and time object of the staircase light",
+  "Block, forced operation and safety priorities",
+  "Scenes",
+  "Logic and thresholds",
+  "Load shedding",
+  "State only when asked with an object, and status bytes",
+  "What it does when bus power fails and returns",
+  "Manual operation with toggle switches",
+  "Its message that it is in operation",
+]
+
+# The manual gives no numbers of the objects.
+
+[[objects]]
+is = "central"
+name = "Central switch"
+type = "1.001"
+flags = "CW"
+
+[[channels]]
+names = "A-L"
+does = "switch"
+
+# "Enable output" and "Enable function Time" of the manual together
+
+[[channels.settings]]
+means = "function"
+name = "Function of the output"
+choices = { off = "Not enabled", switch = "Switching, no time function", staircase = "Staircase lighting" }
+default = "switch"
+
+[[channels.settings]]
+means = "staircase_time"
+name = "Staircase time"
+unit = "s"
+range = [0, 65535]
+default = 300
+when = { function = ["staircase"] }
+
+# With "Time extendable (pumping)" at its default, so that the time only starts again
+
+[[channels.settings]]
+means = "extend"
+name = "Told to go on again while it is on"
+choices = { no = "Time goes on", restart = "Time starts again" }
+default = "restart"
+when = { function = ["staircase"] }
+
+[[channels.settings]]
+means = "manual_off"
+name = "Can be switched off before its time"
+choices = { no = "No", yes = "Yes" }
+default = "yes"
+when = { function = ["staircase"] }
+
+[[channels.settings]]
+means = "prewarning"
+name = "Warning before it goes off"
+choices = { no = "None", object = "Warning object" }
+default = "no"
+when = { function = ["staircase"] }
+
+[[channels.settings]]
+means = "prewarning_time"
+name = "Warning time"
+unit = "s"
+range = [10, 65535]
+default = 45
+when = { function = ["staircase"], prewarning = ["object"] }
+
+# "Enable central object" of the device, off by default, and "Reacts to it" of the output
+
+[[channels.settings]]
+means = "central"
+name = "Follows the central object"
+choices = { no = "No", yes = "Yes" }
+default = "no"
+when = { function = ["switch", "staircase"] }
+
+[[channels.settings]]
+means = "report"
+name = "Sends its state"
+choices = { never = "Never, only when read", change = "When it changes" }
+default = "change"
+when = { function = ["switch", "staircase"] }
+
+[[channels.objects]]
+is = "switch"
+name = "Switch"
+type = "1.001"
+flags = "CW"
+when = { function = ["switch"] }
+
+[[channels.objects]]
+is = "staircase"
+name = "Switch, with staircase time"
+type = "1.001"
+flags = "CW"
+when = { function = ["staircase"] }
+
+[[channels.objects]]
+is = "prewarning"
+name = "Warning staircase lighting"
+type = "1.001"
+flags = "CRT"
+when = { function = ["staircase"], prewarning = ["object"] }
+
+[[channels.objects]]
+is = "state"
+name = "Status switch"
+type = "1.011"
+flags = "CRT"
+when = { function = ["switch", "staircase"] }

@@ -1,0 +1,98 @@
+bus = "KNX"
+maker = "Gira"
+order_number = "2220 00"
+name = "Presence detector, 360°, 1 function block, IP44"
+maker_id = 8
+mounted = "ceiling"
+bus_current = 10
+gtin = ["4010337014683"]
+product_file = "https://katalog.gira.de/en-GB/datenblatt/222000"
+sources = [
+    "https://katalog.gira.de/en-GB/datenblatt/222000",
+    "https://api.katalog.gira.de/api/datasheet/getPDF/en_GB/222000",
+    "https://partner.gira.de/data3/22201290.pdf",
+    "https://partner.gira.de/data3/22203190.pdf",
+    "https://raw.githubusercontent.com/calimero-project/calimero-tools/master/resources/knxManufacturers.properties",
+]
+
+[[channels]]
+names = "Function block 1"
+does = "presence"
+
+[[channels.objects]]
+number = 3
+name = "Output 1 switching"
+type = "1.001"
+flags = "CT"
+
+[[channels.objects]]
+number = 4
+name = "Output 2 switching"
+type = "1.001"
+flags = "CT"
+
+[[channels.objects]]
+number = 5
+name = "Twilight level preset"
+type = "9.004"
+flags = "CW"
+
+[[channels.objects]]
+number = 6
+name = "Teach twilight level"
+type = "1.017"
+flags = "CW"
+
+[[channels.objects]]
+number = 8
+name = "Twilight level off"
+type = "1.003"
+flags = "CWT"
+
+[[channels.objects]]
+number = 9
+name = "Teach switch-off brightness"
+type = "1.017"
+flags = "CW"
+
+[[channels.objects]]
+number = 10
+name = "External brightness"
+type = "9.004"
+flags = "CW"
+
+[[channels.objects]]
+number = 12
+name = "External motion"
+type = "1.010"
+flags = "CW"
+
+[[channels.objects]]
+number = 13
+name = "Movement"
+type = "1.010"
+flags = "CT"
+
+[[channels.objects]]
+number = 14
+name = "Factor for additional delay"
+type = "5.010"
+flags = "CW"
+
+[[channels.objects]]
+number = 15
+name = "Lighting manual on/off"
+type = "1.001"
+flags = "CW"
+
+[[channels.objects]]
+number = 16
+name = "Disable"
+type = "1.003"
+flags = "CRW"
+
+[[channels.objects]]
+number = 17
+name = "Time since last motion"
+type = "7.006"
+flags = "CT"

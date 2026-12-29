@@ -1,0 +1,15 @@
+bus = "KNX"
+maker = "MDT"
+order_number = "BE-02001.01"
+name = "Push button interface, 2 inputs for dry contacts"
+maker_id = 131
+mounted = "inside"
+sources = [
+    "https://www.mdt.de/fileadmin/user_upload/user_upload/download/Archiv/MDT_DS_Universal_Interface_01.pdf",
+    "https://www.mdt.de/fileadmin/user_upload/user_upload/download/Archiv/MDT_TM_Universal_Interface_01.pdf",
+    "https://raw.githubusercontent.com/calimero-project/calimero-tools/master/resources/knxManufacturers.properties",
+]
+
+[[channels]]
+names = "Input A-B"
+does = "key"

@@ -1,0 +1,26 @@
+bus = "KNX"
+maker = "MDT"
+order_number = "SCN-WS3HW.01"
+name = "Weather station, home, 3 brightness sensors, wind and temperature"
+maker_id = 131
+mounted = "wall"
+sources = [
+  "https://www.mdt-group.com/fileadmin/user_upload/user_upload/download/SCN-WS3HW-01_MDT_TM_V11_EN.pdf", # numbers and flags of the objects, version 1.1 of 08/2024
+  "https://www.mdt.de/downloads/produktdatenbanken-enthaelt-die-datenbanken-und-die-dcs-apps.html", # types of the objects, in the product file V13a
+]
+not_simulated = [
+  "Day and night, wind thresholds, facade control",
+  "It has no rain sensor, that is a device of its own",
+]
+
+[[channels]]
+names = "Weather"
+does = "weather"
+objects = [
+  { number = 0, name = "Brightness east", type = "9.004", flags = "CRT" },
+  { number = 17, name = "Brightness south", type = "9.004", flags = "CRT" },
+  { number = 34, name = "Brightness west", type = "9.004", flags = "CRT" },
+  { number = 51, name = "Twilight", type = "9.004", flags = "CRT" },
+  { number = 54, name = "Wind speed", type = "9.005", flags = "CRT" },
+  { number = 55, name = "Outdoor temperature", type = "9.001", flags = "CRT" },
+]

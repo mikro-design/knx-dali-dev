@@ -1,0 +1,12 @@
+bus = "DALI"
+maker = "Helvar"
+order_number = "910"
+name = "Imagine router, 2 DALI lines, Ethernet"
+mounted = "board"
+gear = "controller"
+lines = 2
+supplies = 240 # to each line
+gtin = ["5030797009103"]
+dali_version = 2
+parts = [101, 103]
+sources = ["https://helvar.com/product/910-application-controller/", "https://www.dali-alliance.org/products/2166/"]

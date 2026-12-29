@@ -1,0 +1,15 @@
+bus = "KNX"
+maker = "ABB"
+order_number = "IPS/S3.5.1"
+name = "IP interface, 5 tunnels"
+system = "interface"
+tunnels = 5
+maker_id = 2
+mounted = "board"
+modules = 2
+bus_current = 10
+secure = true
+sources = [
+  "https://library.e.abb.com/public/f0f9b9190f624b4db60c84585f594a1d/IPSS_351_PH_EN_V1-0_9AKK107680A8655_Rev_A.pdf",
+  "https://raw.githubusercontent.com/calimero-project/calimero-tools/master/resources/knxManufacturers.properties",
+]

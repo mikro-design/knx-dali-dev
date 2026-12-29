@@ -1,0 +1,11 @@
+bus = "DALI"
+maker = "B.E.G."
+order_number = "93460"
+name = "PD4N-M-DACO DALI-2, presence detector with its own light control"
+mounted = "ceiling"
+gear = "controller"
+supplies = 80
+gtin = ["4007529934607"]
+dali_version = 2
+parts = [101, 103]
+sources = ["https://www.beg-luxomat.com/en/products/details/PD4N-M-DACO-DALI-2-93460/", "https://www.dali-alliance.org/products/4696/"]

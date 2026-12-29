@@ -1,0 +1,12 @@
+bus = "KNX"
+maker = "ABB"
+order_number = "DG/S 2.64.5.1"
+name = "KNX/DALI gateway Premium, 2 DALI lines"
+mounted = "board"
+modules = 4
+bus_current = 10
+system = "dali_gateway"
+lines = 2
+supplies = 160 # to each line
+gtin = ["4016779067218"]
+sources = ["https://library.e.abb.com/public/dceb931398e54dbea70af86238a849e3/DGS_x6451_TD_en_V1-0_2CDC507175D0211_Rev_A.pdf", "https://www.dali-alliance.org/products/3015/"]

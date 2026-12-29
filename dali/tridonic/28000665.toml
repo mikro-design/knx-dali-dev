@@ -1,0 +1,14 @@
+bus = "DALI"
+maker = "Tridonic"
+order_number = "28000665"
+name = "LCA 25W 350-1050mA one4all C PRE LED driver, compact"
+mounted = "inside"
+gear = "driver"
+gtin = ["9006210523293"]
+dali_version = 2
+parts = [101, 102, 207, 251, 252, 253]
+watts = 25
+sources = [
+    "https://resources.tridonic.com/PDB/Ressource/GroupPdf/en/Driver_LCA_25W_350%E2%80%931050mA_one4all_C_PRE_23308.pdf",
+    "https://www.dali-alliance.org/products/291/",
+]

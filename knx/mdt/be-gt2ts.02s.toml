@@ -1,0 +1,18 @@
+bus = "KNX"
+maker = "MDT"
+order_number = "BE-GT2TS.02S"
+name = "Glass push button with display, 6 keys, temperature sensor, black"
+maker_id = 131
+mounted = "wall"
+product_file = "https://www.mdt-group.com/products/product-detail/glastaster-ii-smart-serie-02.html"
+sources = [
+    "https://www.mdt-group.com/products/product-detail/glastaster-ii-smart-serie-02.html",
+    "https://www.mdt-group.com/fileadmin/user_upload/user_upload/download/MDT_DS_Glass_Push_Button_II_Smart_02.pdf",
+    "https://www.mdt-group.com/fileadmin/user_upload/user_upload/download/MDT_TM_BE_02_Glass_Push_Button_II_Smart_Push_Button_Smart_86_V10.pdf",
+    "https://www.mdt.de/fileadmin/user_upload/user_upload/download/BE-GT2xx-02_MDT_AOI_DE_EN.pdf",
+    "https://raw.githubusercontent.com/calimero-project/calimero-tools/master/resources/knxManufacturers.properties",
+]
+
+[[channels]]
+names = "Button 1-6"
+does = "key"

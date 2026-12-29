@@ -1,0 +1,15 @@
+bus = "KNX"
+maker = "ABB"
+order_number = "IPR/S3.5.1"
+name = "IP router, 5 tunnels"
+system = "router"
+tunnels = 5
+maker_id = 2
+mounted = "board"
+modules = 2
+bus_current = 10
+secure = true
+sources = [
+  "https://library.e.abb.com/public/1e769c11311e45458130db88699fe1c8/IPRS_351_PH_EN_V1-0_2CDC502099D0211_Rev_A.pdf",
+  "https://raw.githubusercontent.com/calimero-project/calimero-tools/master/resources/knxManufacturers.properties",
+]

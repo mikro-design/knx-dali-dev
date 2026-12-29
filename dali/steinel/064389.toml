@@ -1,0 +1,10 @@
+bus = "DALI"
+maker = "Steinel"
+order_number = "064389"
+name = "IR Quattro HD-2 DALI-2 IPD AP, presence and light, surface mounted"
+mounted = "ceiling"
+gear = "sensor"
+gtin = ["4007841064389"]
+dali_version = 2
+parts = [101, 103, 303, 304]
+sources = ["https://www.steinel.de/out/media/datasheet/185360_Data%20sheet%20-%204007841064389%20-%20PRESENCE%20DETECTOR%20IR%20Q%20HD-2%20DALI2-IPD%20AP.pdf", "https://www.dali-alliance.org/products/4838/"]

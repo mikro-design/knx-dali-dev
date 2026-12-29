@@ -1,0 +1,14 @@
+bus = "KNX"
+maker = "MDT"
+order_number = "STV-0640.02"
+name = "Bus power supply, 640 mA"
+system = "supply"
+supplies = 640
+maker_id = 131
+mounted = "board"
+modules = 4
+product_file = "https://www.mdt-group.com/products/product-detail/system-devices/bus-power-supplies/bus-power-supply-stv.html"
+sources = [
+  "https://www.mdt-group.com/products/product-detail/system-devices/bus-power-supplies/bus-power-supply-stv.html",
+  "https://raw.githubusercontent.com/calimero-project/calimero-tools/master/resources/knxManufacturers.properties",
+]

@@ -1,0 +1,10 @@
+bus = "DALI"
+maker = "Helvar"
+order_number = "321D2"
+name = "Ceiling multisensor, presence and light, white"
+mounted = "ceiling"
+gear = "sensor"
+gtin = ["5030797803213"]
+dali_version = 2
+parts = [101, 103, 303, 304]
+sources = ["https://helvar.com/product/321d2-multisensor-dali-2/", "https://www.dali-alliance.org/products/3906/"]

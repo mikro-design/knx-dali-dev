@@ -1,0 +1,264 @@
+bus = "KNX"
+maker = "MDT"
+order_number = "AKS-1616.03"
+name = "Switching actuator, 16 outputs, 16 A"
+maker_id = 131
+mounted = "board"
+modules = 8
+product_file = "https://www.mdt.de/downloads/produktdatenbanken-enthaelt-die-datenbanken-und-die-dcs-apps.html"
+sources = [
+  "https://www.mdt.de/downloads/produktdatenbanken-enthaelt-die-datenbanken-und-die-dcs-apps.html", # product file V32d, how it is delivered
+  "https://www.mdt.de/fileadmin/user_upload/user_upload/download/MDT_DB_Schaltaktor_AKS_03.pdf",
+  "https://www.mdt.de/fileadmin/user_upload/user_upload/download/MDT_THB_AKI_03_04_AKS_03_Schaltaktor_V16.pdf", # settings, behaviour, numbers and flags, version 1.6 of 06/2022
+  "https://www.mdt.de/download/MDT_TM_Switch_Actuator_03.pdf", # types of the objects, version 1.2 of 07/2017
+  "https://raw.githubusercontent.com/calimero-project/calimero-tools/master/resources/knxManufacturers.properties",
+]
+not_simulated = [
+  "Additional object that switches a staircase light without the time",
+  "Staircase light with a time from the bus",
+  "Priority and forced operation, with a time after which they end",
+  "Logic functions",
+  "Scenes",
+  "Threshold switch",
+  "Counter of operating hours and service",
+  "Channels that switch together with another one, or use the settings of channel A",
+  "What it does when bus power fails and returns",
+  "Manual operation and LEDs",
+  "Its message that it is in operation",
+]
+
+[[objects]]
+number = 192 # from "one after the last channel": the manual gives 48 for 4 channels and 240 for 20
+is = "central"
+name = "Central function"
+type = "1.001"
+flags = "CW"
+
+[[channels]]
+names = "A-P"
+does = "switch"
+apart = 12 # the objects of channel B start at 12
+
+# What the channel is used for
+
+[[channels.settings]]
+means = "function"
+name = "Function of the channel"
+choices = { off = "Not active", switch = "Switching", staircase = "Staircase light", pulse = "Switch pulse" }
+default = "switch" # as in the product file V32d, the manual still says that it is not active
+
+[[channels.settings]]
+means = "contact"
+name = "Relay mode"
+choices = { open = "Normally open", closed = "Normally closed" }
+default = "open"
+when = { function = ["switch", "staircase", "pulse"] }
+
+# Switching
+
+[[channels.settings]]
+means = "on_delay"
+name = "On delay"
+unit = "s"
+range = [0, 30000]
+default = 0
+when = { function = ["switch"] }
+
+[[channels.settings]]
+means = "off_delay"
+name = "Off delay"
+unit = "s"
+range = [0, 30000]
+default = 0
+when = { function = ["switch"] }
+
+# Staircase light
+
+[[channels.settings]]
+means = "staircase_time"
+name = "Staircase time"
+unit = "s"
+range = [1, 30000]
+default = 120
+when = { function = ["staircase"] }
+
+[[channels.settings]]
+means = "extend"
+name = "Pressed again while it is on"
+choices = { no = "Time goes on", restart = "Time starts again", add = "Time is added" }
+default = "restart"
+when = { function = ["staircase"] }
+
+[[channels.settings]]
+means = "manual_off"
+name = "Can be switched off before its time"
+choices = { no = "No", yes = "Yes" }
+default = "yes" # from the figures of the manual, which has no table for it
+when = { function = ["staircase"] }
+
+[[channels.settings]]
+means = "prewarning"
+name = "Warning before it goes off"
+choices = { no = "None", light = "Light goes out for a moment", object = "Warning object", both = "Light and warning object" }
+default = "no"
+when = { function = ["staircase"] }
+
+[[channels.settings]]
+means = "prewarning_off"
+name = "Light is out as a warning for"
+unit = "s"
+range = [0, 30000]
+default = 1
+when = { function = ["staircase"], prewarning = ["light", "both"] }
+
+[[channels.settings]]
+means = "prewarning_time"
+name = "Time after the warning"
+unit = "s"
+range = [0, 30000]
+default = 10
+when = { function = ["staircase"], prewarning = ["light", "object", "both"] }
+
+# Pulse
+
+[[channels.settings]]
+means = "pulse_time"
+name = "Pulse time"
+unit = "ms"
+range = [300, 30000]
+default = 500
+when = { function = ["pulse"] }
+
+[[channels.settings]]
+means = "pulse_again"
+name = "Second pulse"
+choices = { no = "No", yes = "Yes" }
+default = "no"
+when = { function = ["pulse"] }
+
+[[channels.settings]]
+means = "pulse_pause"
+name = "Time to the second pulse"
+unit = "ms"
+range = [500, 30000]
+default = 500
+when = { function = ["pulse"], pulse_again = ["yes"] }
+
+# For switching and staircase light
+
+[[channels.settings]]
+means = "central"
+name = "Follows the central object"
+choices = { no = "No", yes = "Yes" }
+default = "no"
+when = { function = ["switch", "staircase"] }
+
+[[channels.settings]]
+means = "report"
+name = "Sends its state"
+choices = { never = "Never, only when asked", change = "When it changes", change_and_lock = "When it changes, also by locking", always = "After every command" }
+default = "change"
+when = { function = ["switch", "staircase"] }
+
+[[channels.settings]]
+means = "report_every"
+name = "Sends its state again every (0 = not)"
+unit = "s"
+range = [0, 30000]
+default = 0
+when = { function = ["switch", "staircase"] }
+
+[[channels.settings]]
+means = "inverted"
+name = "Additional inverted state"
+choices = { no = "No", yes = "Yes" }
+default = "no"
+when = { function = ["switch", "staircase"] }
+
+# Locking
+
+[[channels.settings]]
+means = "at_lock"
+name = "When it is locked"
+choices = { off = "Off", on = "On", keep = "No change" }
+default = "keep"
+when = { function = ["switch", "staircase"] }
+
+[[channels.settings]]
+means = "at_lock"
+name = "When it is locked"
+choices = { off = "Off", keep = "No change" }
+default = "keep"
+when = { function = ["pulse"] }
+
+[[channels.settings]]
+means = "at_unlock"
+name = "When it is unlocked"
+choices = { off = "Off", on = "On", keep = "No change", catch_up = "As before, or what was asked for since", previous = "As before" }
+default = "keep"
+when = { function = ["switch"] }
+
+[[channels.settings]]
+means = "at_unlock"
+name = "When it is unlocked"
+choices = { off = "Off", start = "Starts its time or pulse" }
+default = "off"
+when = { function = ["staircase", "pulse"] }
+
+# Group objects, with the numbers of channel A
+
+[[channels.objects]]
+number = 0
+is = "switch"
+name = "Switch"
+type = "1.001"
+flags = "CW"
+when = { function = ["switch"] }
+
+[[channels.objects]]
+number = 1
+is = "staircase"
+name = "Staircase light"
+type = "1.001"
+flags = "CW"
+when = { function = ["staircase"] }
+
+[[channels.objects]]
+number = 1
+is = "pulse"
+name = "Switch pulse"
+type = "1.001"
+flags = "CW"
+when = { function = ["pulse"] }
+
+[[channels.objects]]
+number = 3
+is = "prewarning"
+name = "Prewarning"
+type = "1.001"
+flags = "CT" # version 1.6 of the manual; version 1.2 has it readable as well
+when = { function = ["staircase"], prewarning = ["object", "both"] }
+
+[[channels.objects]]
+number = 4
+is = "lock"
+name = "Lock"
+type = "1.003"
+flags = "CW"
+when = { function = ["switch", "staircase", "pulse"] }
+
+[[channels.objects]]
+number = 7
+is = "state"
+name = "State"
+type = "1.011"
+flags = "CRT"
+when = { function = ["switch", "staircase"] }
+
+[[channels.objects]]
+number = 8
+is = "inverted_state"
+name = "Inverted state"
+type = "1.011"
+flags = "CRT"
+when = { function = ["switch", "staircase"], inverted = ["yes"] }

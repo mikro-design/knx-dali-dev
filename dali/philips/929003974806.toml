@@ -1,0 +1,15 @@
+bus = "DALI"
+maker = "Philips"
+order_number = "929003974806"
+name = "Xi CR 40W 0.2-1.05A outdoor LED driver with bus supply, D4i"
+mounted = "inside"
+gear = "driver"
+supplies = 52 # powers the DALI bus itself, unless that is switched off
+gtin = ["8720169343368"]
+dali_version = 2
+parts = [101, 102, 150, 207, 250, 251, 252, 253]
+watts = 40
+sources = [
+    "https://www.assets.signify.com/is/content/Signify/929003974806-Xitanium-Xi-CR-40W-02-105A-SDMP-230V-C123-sXt-20260609-PDS",
+    "https://www.dali-alliance.org/products/9864/",
+]

@@ -1,0 +1,12 @@
+bus = "DALI"
+maker = "Beckhoff"
+order_number = "EL6821"
+name = "EtherCAT terminal, DALI-2 master with a bus supply"
+mounted = "board"
+gear = "gateway"
+lines = 1
+supplies = 220
+gtin = ["7629999731738"]
+dali_version = 2
+parts = [101, 103]
+sources = ["https://www.beckhoff.com/en-en/products/i-o/ethercat-terminals/el6xxx-communication/el6821.html", "https://www.dali-alliance.org/products/7972/"]

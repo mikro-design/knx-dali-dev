@@ -1,0 +1,13 @@
+bus = "KNX"
+maker = "MDT"
+order_number = "SCN-USBR.02"
+name = "USB interface"
+system = "usb"
+maker_id = 131
+mounted = "board"
+modules = 2
+product_file = "https://www.mdt-group.com/products/product-detail/system-devices/system-devices/usb-interface.html"
+sources = [
+  "https://www.mdt-group.com/products/product-detail/system-devices/system-devices/usb-interface.html",
+  "https://raw.githubusercontent.com/calimero-project/calimero-tools/master/resources/knxManufacturers.properties",
+]

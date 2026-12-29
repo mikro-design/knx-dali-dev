@@ -1,0 +1,19 @@
+bus = "KNX"
+maker = "Gira"
+order_number = "5133 00"
+name = "Push button sensor, 3 rockers, for bus coupler 3"
+maker_id = 8
+mounted = "wall"
+gtin = ["4010337086857"]
+product_file = "https://katalog.gira.de/en-GB/datenblatt/513300"
+sources = [
+    "https://katalog.gira.de/en-GB/datenblatt/513300",
+    "https://api.katalog.gira.de/api/datasheet/getPDF/en_GB/513300",
+    "https://partner.gira.de/data3/51111390.pdf",
+    "https://partner.gira.de/data3/51313190.pdf",
+    "https://raw.githubusercontent.com/calimero-project/calimero-tools/master/resources/knxManufacturers.properties",
+]
+
+[[channels]]
+names = "Rocker 1-3"
+does = "key"

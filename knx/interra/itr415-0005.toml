@@ -1,0 +1,77 @@
+bus = "KNX"
+maker = "Interra"
+order_number = "ITR415-0005"
+name = "Presence detector, high bay plus, white"
+maker_id = 263
+mounted = "ceiling"
+bus_current = 5
+sources = [
+    "https://interratechnology.com/documents/ITR415-0005.pdf",
+    "https://www.interratechnology.com/storage/products/documents/product-manual-6776516c65ac0.pdf",
+    "https://raw.githubusercontent.com/calimero-project/calimero-tools/master/resources/knxManufacturers.properties",
+]
+
+[[channels]]
+names = "Presence 1-4"
+does = "presence"
+apart = 13
+
+[[channels.objects]]
+number = 33
+name = "Lock"
+type = "1.003"
+flags = "CWU"
+
+[[channels.objects]]
+number = 34
+name = "Presence output"
+type = "1.001"
+flags = "CRT"
+
+[[channels.objects]]
+number = 35
+name = "Light-on time"
+type = "7.005"
+flags = "CWU"
+
+[[channels.objects]]
+number = 36
+name = "External movement"
+type = "1.001"
+flags = "CW"
+
+[[channels.objects]]
+number = 37
+name = "External brightness"
+type = "9.004"
+flags = "CW"
+
+[[channels.objects]]
+number = 38
+name = "Brightness threshold"
+type = "9.004"
+flags = "CRWTU"
+
+[[channels.objects]]
+number = 39
+name = "Manual on/off"
+type = "1.001"
+flags = "CWU"
+
+[[channels.objects]]
+number = 40
+name = "Relative dimming"
+type = "3.007"
+flags = "CWU"
+
+[[channels.objects]]
+number = 41
+name = "Absolute dimming"
+type = "5.001"
+flags = "CWU"
+
+[[channels.objects]]
+number = 42
+name = "Status of control"
+type = "1.001"
+flags = "CRT"

@@ -1,0 +1,12 @@
+bus = "DALI"
+maker = "WAGO"
+order_number = "753-647"
+name = "DALI Multi-Master, module for the WAGO I/O System 750"
+mounted = "board"
+gear = "gateway"
+lines = 1
+supplies = 200
+gtin = ["4050821475712"]
+dali_version = 2
+parts = [101, 103]
+sources = ["https://www.wago.com/global/i-o-systems/dali-multi-master/p/753-647", "https://s3.amazonaws.com/shopforautomation.com/WAGO_DATASHEET/753-647.pdf", "https://www.dali-alliance.org/products/2036/"]

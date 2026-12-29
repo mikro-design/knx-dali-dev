@@ -1,0 +1,23 @@
+bus = "KNX"
+maker = "Gira"
+order_number = "5142 00"
+name = "Push button sensor, 2 rockers, display and room controller"
+maker_id = 8
+mounted = "wall"
+gtin = ["4010337086888"]
+product_file = "https://katalog.gira.de/en-GB/datenblatt/514200"
+sources = [
+    "https://katalog.gira.de/en-GB/datenblatt/514200",
+    "https://api.katalog.gira.de/api/datasheet/getPDF/en_GB/514200",
+    "https://partner.gira.de/data3/51421690.pdf",
+    "https://partner.gira.de/data3/51423590.pdf",
+    "https://raw.githubusercontent.com/calimero-project/calimero-tools/master/resources/knxManufacturers.properties",
+]
+
+[[channels]]
+names = "Rocker 1-2"
+does = "key"
+
+[[channels]]
+names = "Room temperature controller"
+does = "thermostat"

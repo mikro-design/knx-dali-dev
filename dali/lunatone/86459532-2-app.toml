@@ -1,0 +1,10 @@
+bus = "DALI"
+maker = "Lunatone"
+order_number = "86459532-2-app"
+name = "DALI-2 MC, 4 inputs for push buttons or switches, control logic switched on"
+mounted = "inside"
+gear = "buttons"
+gtin = ["9010342013492"]
+dali_version = 2
+parts = [101, 103, 301]
+sources = ["https://www.lunatone.com/wp-content/uploads/2020/08/86459532-DALI-2_MC_EN_D0084-2.pdf", "https://www.dali-alliance.org/products/8708/"]

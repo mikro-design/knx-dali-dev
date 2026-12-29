@@ -1,0 +1,12 @@
+bus = "DALI"
+maker = "Lunatone"
+order_number = "24033444"
+name = "DALI-2 PS, bus supply for a rail"
+mounted = "board"
+modules = 1
+gear = "supply"
+supplies = 200
+gtin = ["9010342010002"]
+dali_version = 2
+parts = [101]
+sources = ["https://www.lunatone.com/wp-content/uploads/2018/03/24033444_DALI_PS_GER_D0077.pdf", "https://www.lunatone.com/wp-content/uploads/2026/05/24033444_DALI-2_PS_AT0077.pdf", "https://www.dali-alliance.org/products/390/"]

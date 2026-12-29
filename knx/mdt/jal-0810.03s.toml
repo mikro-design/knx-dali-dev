@@ -1,0 +1,24 @@
+bus = "KNX"
+maker = "MDT"
+order_number = "JAL-0810.03S"
+name = "Blind actuator, 8 outputs, 230 V, Secure"
+maker_id = 131
+mounted = "board"
+modules = 8
+secure = true
+sources = [
+  "https://www.mdt.de/download/MDT_Produktliste_CH.pdf", # catalogue 04/2026
+  "https://raw.githubusercontent.com/calimero-project/calimero-tools/master/resources/knxManufacturers.properties",
+]
+not_simulated = [
+  "Central objects with a delay",
+  "Automatic positions and scenes",
+  "Shading by the position of the sun",
+  "Ventilation with window contacts",
+  "Counter of operating hours",
+  "Manual operation and LEDs",
+]
+
+[[channels]]
+names = "A-H"
+does = "blind"

@@ -1,0 +1,12 @@
+bus = "KNX"
+maker = "Siemens"
+order_number = "5WG1 141-1AB21"
+name = "KNX/DALI Gateway Twin plus N 141/21, 2 DALI lines"
+mounted = "board"
+modules = 4
+bus_current = 5
+system = "dali_gateway"
+lines = 2
+supplies = 190 # to each line
+gtin = ["4001869471426"]
+sources = ["https://knx-td.sihub.siemens.com/en/tpi/5WG1_141_1AB03_21_31_tpi_en_RS-AI.pdf", "https://www.dali-alliance.org/products/4275/"]

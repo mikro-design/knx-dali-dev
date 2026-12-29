@@ -1,0 +1,16 @@
+bus = "KNX"
+maker = "Siemens"
+order_number = "5WG1 146-1AB03"
+name = "IP router N 146/03, 5 tunnels"
+system = "router"
+tunnels = 5
+maker_id = 1
+mounted = "board"
+modules = 2
+bus_current = 4
+secure = true
+product_file = "https://knx-td.sihub.siemens.com/search_find_en.htm"
+sources = [
+  "https://knx-td.sihub.siemens.com/en/tpi/5WG1_146_1AB03_tpi_en_RS-AD.pdf",
+  "https://raw.githubusercontent.com/calimero-project/calimero-tools/master/resources/knxManufacturers.properties",
+]

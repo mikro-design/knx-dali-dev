@@ -1,0 +1,15 @@
+bus = "KNX"
+maker = "Gira"
+order_number = "2167 00"
+name = "IP router, 4 tunnels"
+system = "router"
+tunnels = 4
+maker_id = 8
+mounted = "board"
+modules = 2
+secure = true
+sources = [
+  "https://api.katalog.gira.de/api/datasheet/getPDF/en_GB/216700",
+  "https://download.gira.com/data3/21673990.pdf",
+  "https://raw.githubusercontent.com/calimero-project/calimero-tools/master/resources/knxManufacturers.properties",
+]

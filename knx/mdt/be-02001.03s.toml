@@ -1,0 +1,17 @@
+bus = "KNX"
+maker = "MDT"
+order_number = "BE-02001.03S"
+name = "Push button interface, 2 inputs for dry contacts, secure"
+maker_id = 131
+mounted = "inside"
+secure = true
+product_file = "https://www.mdt-group.com/products/product-detail/sensors/binary-inputs/universal-interface-be-secure.html"
+sources = [
+    "https://www.mdt-group.com/products/product-detail/sensors/binary-inputs/universal-interface-be-secure.html",
+    "https://www.mdt-group.com/fileadmin/user_upload/user_upload/download/BE-0x001-03S_MDT_AOI_DE_EN.pdf",
+    "https://raw.githubusercontent.com/calimero-project/calimero-tools/master/resources/knxManufacturers.properties",
+]
+
+[[channels]]
+names = "Channel 1-2"
+does = "key"

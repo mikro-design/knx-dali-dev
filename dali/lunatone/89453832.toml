@@ -1,0 +1,14 @@
+bus = "DALI"
+maker = "Lunatone"
+order_number = "89453832"
+name = "LED dimmer for 12-48 V strips, 4 channels, 16 A"
+mounted = "inside"
+gear = "driver"
+dali_version = 2
+parts = [101, 102, 207]
+addresses = 4
+sources = [
+    "https://www.lunatone.com/en/product/dali-4ch-led-dimmer-cv/",
+    "https://www.lunatone.com/wp-content/uploads/2018/03/86459560_DALI_4Ch_LED_Dimmer_CV_SD2_EN_D0015.pdf",
+    "https://www.dali-alliance.org/products/3287/",
+]

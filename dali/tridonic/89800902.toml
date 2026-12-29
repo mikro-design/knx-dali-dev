@@ -1,0 +1,13 @@
+bus = "DALI"
+maker = "Tridonic"
+order_number = "89800902"
+name = "EM converterLED PRO 202A 50V emergency unit, 1/2/3 h"
+mounted = "inside"
+gear = "emergency"
+gtin = ["9006210759845"]
+dali_version = 2
+parts = [101, 102, 202]
+sources = [
+    "https://resources.tridonic.com/PDB/Ressource/GroupPdf/en/EM_converterLED_PRO_MH_LiFePO4_50_V_29399.pdf",
+    "https://www.dali-alliance.org/products/6370/",
+]
